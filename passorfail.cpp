@@ -27,6 +27,7 @@ int main(){
     }
     printf("the marks of student is :%d,%d,%d",marks[0],marks[1],marks[2]);
     printf("\nthe average marks is :%d",avarage);
+    printf("\nthe total marks is :%d",sum);
 
 
 }
