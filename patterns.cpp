@@ -4,6 +4,11 @@ using namespace std;
 // function to print the pattern1
 
 void pattern1(){
+    /*
+    * * * * *
+    * * * * * 
+    * * * * *
+    */
    int r;
     cout<<"enter the no of rows:";
     cin>>r;
@@ -19,6 +24,14 @@ void pattern1(){
     }
     }
 void pattern2(){
+    /*
+    * 
+    * * 
+    * * * 
+    * * * * 
+    * * * * * *
+    */
+
     int r;
     cout<<"enter the no of rows:";
     cin>>r;
@@ -30,6 +43,12 @@ void pattern2(){
         }
     }
 void pattern3(){
+    /*
+    1
+    1 2
+    1 2 3
+    1 2 3 4
+    */
     
     int r;
     cout<<"enter the no of rows:";
