@@ -80,6 +80,19 @@ void pattern4(){
 
    }
 }
+void pattern5(){
+    int r;
+    cout<<"enter the no of rows:";
+    cin>>r;
+    for(int i=r;i>0;i--){
+        for (int j=i;j>0;j--){
+          cout<<"*"<<" "  ;
+        }
+        cout<<endl;
+    }
+
+
+}
 
 
 
@@ -92,7 +105,8 @@ int main(){
     // pattern1();
     // pattern2();
     // pattern3();
-    pattern4();
+    // pattern4();
+    pattern5();
 
 
 }
