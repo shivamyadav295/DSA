@@ -94,8 +94,22 @@ void pattern5(){
 
 }
 
+void pattern6(){
+    int n;
+    cout<<"enter the value of n:";
+    cin>>n;
+    for(int i =n;i>0;i--){
+        for(int j=1;j<=i;j++){
+            cout<< j <<" ";
+        }
+        cout<<endl;
+    }
+}
 
 
+void pattern7(){
+    
+}
 
 
 
@@ -106,7 +120,8 @@ int main(){
     // pattern2();
     // pattern3();
     // pattern4();
-    pattern5();
+    // pattern5();
+    //pattern6();
 
 
 }
