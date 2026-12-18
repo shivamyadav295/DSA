@@ -135,10 +135,16 @@ void pattern8(){
         for(int j=0;j<i;j++){
             cout<<" ";
         }
-        for(int k=0;)
+        for(int k=0;k< 2*r-(2*i+1);k++){
+            cout<<"*";
+        }
+          
+        for(int l=0;l<i;l++){
+            cout<<" ";
     
     }
-    
+    cout<<endl;
+}
 }
 
 
@@ -154,7 +160,8 @@ int main(){
     // pattern4();
     // pattern5();
     //pattern6();
-    pattern7();
+    // pattern7();
+    pattern8();
 
 
 }
