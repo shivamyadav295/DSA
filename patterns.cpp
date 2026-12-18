@@ -108,8 +108,40 @@ void pattern6(){
 
 
 void pattern7(){
+    int n;
+    cout<<"enter the no of rows:";
+    cin>>n;
+        for( int i =0; i<n;i++){
+            for(int j=1;j<n-i;j++){
+                cout<<" ";
+            }
+            for(int k=0;k<2*i+1;k++){
+                cout<<"*";
+            }
+            for(int l=1;l<n-i;l++){
+                cout<<" ";
+            }
+            cout<<endl;
+    
+        }
+
+    }
+
+void pattern8(){
+    int r ;
+    cout<<"enter the no of rows:";
+    cin>>r;
+    for (int i=0;i<r;i++){
+        for(int j=0;j<i;j++){
+            cout<<" ";
+        }
+        for(int k=0;)
+    
+    }
     
 }
+
+
 
 
 
@@ -122,6 +154,7 @@ int main(){
     // pattern4();
     // pattern5();
     //pattern6();
+    pattern7();
 
 
 }
