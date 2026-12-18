@@ -146,6 +146,25 @@ void pattern8(){
     cout<<endl;
 }
 }
+void pattern9(){
+    int n;
+    cout<<"enter the no of rows:";
+    cin>>n;
+    for(int i=0;i<2*n-1;i++){
+        int star=i;
+        if(i>n){
+            star=2*n-i;
+        }
+        for(int j=0; j<star;j++){
+            cout<<"*";
+        }
+    cout<<endl;
+    }
+}
+void pattern10(){
+    
+
+}
 
 
 
@@ -161,7 +180,7 @@ int main(){
     // pattern5();
     //pattern6();
     // pattern7();
-    pattern8();
+    pattern9();
 
 
 }
