@@ -179,7 +179,27 @@ void pattern10(){
         }
      cout<<endl;   
     }
-
+}
+void pattern11(){
+    int n;
+    cout<<"enter the no of rows:";
+    cin>>n;
+    int space=(2*n)-2;
+   
+    for(int i=1;i<=n;i++){
+         
+        for(int j=1;j<=i;j++){
+            cout<<j;
+        }
+        for(int j=0;j<=space;j++){
+            cout<<" ";
+        }
+        for(int j=i;j>=1;j--){
+            cout<<j;
+        }
+        cout<<endl;
+        space=space-2;
+    }
 
 }
 
@@ -197,7 +217,7 @@ int main(){
     // pattern5();
     //pattern6();
     // pattern7();
-    pattern10();
+    pattern11();
 
 
 }
