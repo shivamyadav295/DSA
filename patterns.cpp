@@ -217,7 +217,104 @@ void pattern12(){
      }
 }
 
+void pattern13(){
+    int n;
+    cout<<"enter the no of rows:";
+    cin>>n;
+    
+    for(int i=1;i<=n;i++){
+        char count='A';
+        for(int j=1;j<=i;j++){
+            cout<<count<<" ";
+            count=count+1;
+            
+        }
+    cout<<endl;
+     }
+}
 
+void pattern14(){
+    int n;
+    cout<<"enter the no of rows:";
+    cin>>n;
+    char count='A';
+    for(int i=n;i>0;i--){
+        for(int j=0;j<i;j++){
+            cout<<count<<" ";
+            count++;
+        }
+        cout<<endl;
+        count='A';
+    }
+    
+}
+
+
+void pattern15(){
+    int n;
+    cout<<"enter the no of rows:";
+    cin>>n;
+    char count='A';
+    for(int i=1;i<=n;i++){
+        for(int j=0;j<i;j++){
+            cout<<count<<" ";
+        }
+        cout<<endl;
+        count++;
+    }
+    
+}
+
+
+void pattern16(){
+    int n;
+    cout<<"enter the no of rows:";
+    cin>>n;
+    
+   
+    for(int i=0;i<n;i++){
+        for(int j=0;j<n-i-1;j++){
+        cout<<" ";
+        }
+        char ch='A';
+        
+        for(int j=0;j<2*i+1;j++){
+            cout<<ch;
+            if(j<(2*i+1)/2){
+                ch++;
+            }
+            
+            else{
+                ch--;
+            }
+            
+            
+        }
+        for(int j=0;j<n-i-1;j++){
+            cout<<" ";
+        }
+
+        cout<<endl;
+        
+    }
+    
+}
+
+void pattern17(){
+    int n;
+    cout<<"enter the no of rows:";
+    cin>>n;
+    char count='E';
+    for(int i=0;i<n;i++){
+        for(int j=0;j<=i;j++){
+            cout<<count<<" ";
+            count++;
+        }
+        cout<<endl;
+        count='E'-i-1;
+    }
+    
+}
 
 
 
@@ -232,7 +329,7 @@ int main(){
     // pattern5();
     //pattern6();
     // pattern7();
-    pattern12();
+    pattern17();
 
 
 }
