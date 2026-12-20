@@ -329,9 +329,9 @@ int main(){
     // pattern5();
     //pattern6();
     // pattern7();
-    pattern8();
-    pattern9();
-    pattern10();
+    // pattern8();
+    // pattern9();
+    // pattern10();
 
 
 
