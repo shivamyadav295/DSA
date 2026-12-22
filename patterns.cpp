@@ -202,7 +202,6 @@ void pattern11(){
     }
 
 }
-
 void pattern12(){
     int n;
     cout<<"enter the no of rows:";
@@ -216,7 +215,6 @@ void pattern12(){
     cout<<endl;
      }
 }
-
 void pattern13(){
     int n;
     cout<<"enter the no of rows:";
@@ -232,7 +230,6 @@ void pattern13(){
     cout<<endl;
      }
 }
-
 void pattern14(){
     int n;
     cout<<"enter the no of rows:";
@@ -248,8 +245,6 @@ void pattern14(){
     }
     
 }
-
-
 void pattern15(){
     int n;
     cout<<"enter the no of rows:";
@@ -264,14 +259,10 @@ void pattern15(){
     }
     
 }
-
-
 void pattern16(){
     int n;
     cout<<"enter the no of rows:";
-    cin>>n;
-    
-   
+    cin>>n;  
     for(int i=0;i<n;i++){
         for(int j=0;j<n-i-1;j++){
         cout<<" ";
@@ -299,7 +290,6 @@ void pattern16(){
     }
     
 }
-
 void pattern17(){
     int n;
     cout<<"enter the no of rows:";
@@ -315,10 +305,6 @@ void pattern17(){
     }
     
 }
-
-
-  
-
 void pattern18() {
     int n;
     cout << "enter the no of rows:";
