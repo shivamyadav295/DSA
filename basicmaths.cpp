@@ -6,6 +6,7 @@ void digit(int n){
     int count=0;
     int original=n;
     int largest=0;
+    double fac=1;
     while(n>0){
     mod=n%10;
     cout<<"the last digit is:"<<mod;
@@ -24,6 +25,8 @@ void digit(int n){
     cout<<endl;
     cout<<endl;
     cout<<"total no of elements present in digit are :"<<count;
+    cout<<endl;
+    cout<<"factorial of digit is :"<<fac;
     cout<<endl;
     cout<<endl;
     cout<<"largest digit in the number is :"<<largest;
