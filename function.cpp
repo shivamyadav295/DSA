@@ -6,6 +6,7 @@ int call_by_value(int a,int b){
     b--;
     return a;    
 }
+
 void call_address(int *a,int *b){
     *a=50;
     *b=100;
