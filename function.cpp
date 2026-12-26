@@ -19,7 +19,7 @@ int main(){
     cout<<"The x and y is :"<<call_by_value(x,y)<<endl<<x<<" "<<endl;
     call_address(&x,&y);
     cout<<"The value of x and y before call by address:"<<x<<endl<<y<<endl;
-    cout<<"The x and y after call by address:"<<endl;
+    cout<<"The x and y after call by address :"<<endl;
     cout<<x<<endl<<y<<endl;
 
 }
