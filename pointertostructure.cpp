@@ -23,6 +23,7 @@ int main(){
     cout<<endl;
     cout<<r->length;
     cout<<endl;
+     cout<<endl;
     
 
     
