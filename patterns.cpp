@@ -33,7 +33,7 @@ void pattern2(){
     */
 
     int r;
-    cout<<"enter the no of rows:";
+    cout<<"enter the no  of rows:";
     cin>>r;
         for(int i=0;i<r;i++){
             for(int j=0;j<=i;j++){
