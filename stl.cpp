@@ -17,5 +17,8 @@ int main(){
     cout<<endl;
     cout<<v[3];
     cout << *(v.end() - 1) ;
+    cout<<endl;
+    cout<<v.front();
+    cout<<endl;
 
 }
