@@ -1,4 +1,6 @@
 #include<iostream>
+#include<vector>
+#include<string>
 using namespace std;
 
 int main(){
@@ -20,5 +22,14 @@ int main(){
     cout<<endl;
     cout<<v.front();
     cout<<endl;
+    cout<<v.at(4);
+    cout<<endl;
+    // vector pairs
+    vector<pair<int,string>> p={{1,"sonu"},{2,"shivam"},{3,"shruti"}};
+    p.emplace_back(4,"dikshaa");
+    p.push_back({5,"sumit"});
+    for(pair<int,string>i:p){
+        cout<<i.first<<" -> "<<i.second<<endl;
+    }
 
 }
