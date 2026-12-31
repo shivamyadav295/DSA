@@ -31,5 +31,8 @@ int main(){
     for(pair<int,string>i:p){
         cout<<i.first<<" -> "<<i.second<<endl;
     }
+    cout<<v.front()<<endl;
+    cout<<v.back()<<endl;
+
 
 }
