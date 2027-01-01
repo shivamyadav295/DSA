@@ -5,25 +5,32 @@ int recursion(int n){
         return 0;
     }
     else{
-        
-        cout<<n<<endl;
-        recursion(n-1);
-    }
-   
-
+        return recursion(n-1)+n;
+    }   
 }
-// fun2
+
 int fun2(int n){
     if(n>0){
+        cout<<n<<" ";
+        cout<<endl;
         fun2(n-1);
-        cout<<n<<endl;
+        cout<<endl;
+        cout<<n<<" ";
+        
     }
     
 }
+
+
+
+
+
+
 // recursion function
 int main(){
     int n;
     cout<<"enter the value of n:";
     cin>>n;
-    recursion(n);
+    cout<<"The sum of first n natural numbers is: "<<recursion(n)<<endl;
+    fun2(n);
 }
