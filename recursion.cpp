@@ -5,10 +5,20 @@ int recursion(int n){
         return 0;
     }
     else{
+        
         cout<<n<<endl;
-        return recursion (n-1);
+        recursion(n-1);
     }
+   
 
+}
+// fun2
+int fun2(int n){
+    if(n>0){
+        fun2(n-1);
+        cout<<n<<endl;
+    }
+    
 }
 // recursion function
 int main(){
